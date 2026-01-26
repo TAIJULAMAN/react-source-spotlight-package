@@ -25,7 +25,7 @@
     "code-showcase",
     "job-seeker"
   ],
-  "author": "",
+  "author": "TAIJULAMAN",
   "license": "MIT",
   "dependencies": {
     "commander": "^11.1.0",
@@ -68,6 +68,6 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/react-source-spotlight"
+    "url": "https://github.com/TAIJULAMAN/react-source-spotlight-package"
   }
 }
